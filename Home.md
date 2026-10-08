@@ -7,7 +7,7 @@
 
 Individual session pages list bibliographies on each topic. For general, introductory readings on digital classics see the long list below (more recent works are likely to be more useful and relevant):
 
-* _Open Data in Ancient and Byzantine Studies_ (2026). Edited by Valeria Vitale & Gabriel Bodard. University of London Press. Available: https://uolpress.co.uk/book/open-data-in-ancient-and-byzantine-studies/
+* _Open Data in Ancient and Byzantine Studies_ (2026). Edited by Valeria Vitale & Gabriel Bodard. University of London Press. DOI: https://doi.org/10.63674/shcx2882
 * _Representing the Ancient World through Data_ (2024). Edited by Paola Marongiu, Patrick J. Burns, Andrea Farina, Martina Astrid Rodda. _Journal of Open Humanities Data_ collected issue.  Available: https://openhumanitiesdata.metajnl.com/collections/representing-the-ancient-world
 * _Can’t Touch This: Digital Approaches to Materiality in Cultural Heritage_ (2023). Edited by Chiara Palladino, Gabriel Bodard. London: Ubiquity Press. Available: https://doi.org/10.5334/bcv
 * _Capturing the Senses: Digital Methods for Sensory Archaeologies_ (2023). Edited by Eleanor Betts, Giacomo Landeschi. Quantitative Methods in the Humanities and Social Sciences. Springer Cham. Available: https://doi.org/10.1007/978-3-031-23133-9
