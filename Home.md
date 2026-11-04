@@ -1,6 +1,6 @@
 ## SunoikisisDC academic programmes, 2026–27
 
-* Spring 2027, Digital Classics (led by Gabriel Bodard & Hallie Meredith)
+* [Spring 2027, Digital Classics](Spring-DC) (led by Gabriel Bodard & Hallie Meredith)
 * Summer 2027 (tbc)
 
 ### Introductory readings
