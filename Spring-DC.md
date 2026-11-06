@@ -1,5 +1,5 @@
 # SunoikisisDC Digital Classics
-##Spring 2027
+## Spring 2027
 
 Organised by Gabriel Bodard (University of London) and Hallie Meredith (Washington State University)
 
