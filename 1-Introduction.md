@@ -1,12 +1,14 @@
 ## Sunoikisis Digital Classics Spring 2027
 
-Session 1: Introduction: Finding and Cleaning Texts
+#### Session 1: Introduction: Finding and Cleaning Texts
 
-Led by: Monica Berti (University of Leipzig), Gabriel Bodard (University of London), Hallie Meredith (Washington State University), Katharine Shields (King's College London)
+**Led by**: Monica Berti (University of Leipzig), Gabriel Bodard (University of London), Hallie Meredith (Washington State University), Katharine Shields (King's College London)
 
-Thursday 14th January 2027, 16:00—17:30 GMT
+**Date**: Thursday 14th January 2027, 16:00—17:30 GMT
 
-* Slides: tba
+**Youtube link**: tba
+
+**Slides**: tba
 
 ### Outline
 
