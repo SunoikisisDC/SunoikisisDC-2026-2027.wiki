@@ -12,7 +12,7 @@
 
 ### Outline
 
-* tba
+This session introduces the SunoikisisDC scheme in general and this semester's programme of seminars in particular, highlighting particular threads and recurring themes. We then introduce some of the main sources of free classical texts to download, and the format or licensing issues arising from each. We discuss some of the main kinds of open licence, including the Creative Commons and open source software licenses, that allow free and replicable use of research data and tools. We end by recommending students follow a tutorial in the use of Regular Expressions (RegEx) to help clean up texts so they are ready to use in some of the analysis or annotation tools presented in the rest of the semester.
 
 ### Required Readings
 
