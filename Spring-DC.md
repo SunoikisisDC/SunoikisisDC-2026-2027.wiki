@@ -12,7 +12,7 @@ All meetings on Thursdays at 16:00–17:30 GMT = 08:00–09:30 PST
 1. Thu, 11 Feb 2027. [Text Analysis and Visualisation](5-Text-Analysis) (Kaspar Beelen, Megan Bushnell, Christopher Ohge)
 1. Thu, 25 Feb 2027. [Papyrology and Digital Methods](6-Papyrology) (Despina Borcea, Marja Vierros)
 1. Thu, 4 Mar 2027. [Epigraphic Editions, Text and Internationalisation](7-Epigraphic-Text) (Gabriel Bodard, Nicolas Souchon)
-1. Thu, 11 Mar 2027. [Translation and Text Alignment](8-Translation-Alignment) (Marianne Reboul, Fornoosh Shamsian)
+1. Thu, 11 Mar 2027. [Translation and Text Alignment](8-Translation-Alignment) (Franziska Naether, Marianne Reboul, Farnoosh Shamsian)
 1. Thu, 18 Mar 2027. [Language Models and Machine Learning](9-Language-Models) (Andrea Farina, Francesco Mambrini)
 
 ### Introductory readings
