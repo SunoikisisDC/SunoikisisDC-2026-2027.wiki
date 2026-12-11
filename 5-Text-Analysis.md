@@ -1,8 +1,8 @@
 ## Sunoikisis Digital Classics Spring 2027
 
-#### Session 5. …
+#### Session 5. Text Analysis and Visualisation
 
-**Led by**: …
+**Led by**: Kaspar Beelen (University of London), Megan Bushnell (Oxford University), Christopher Ohge (University of London)
 
 **Date**: Thursday 11th February 2027, 16:00–17:30 GMT
 
@@ -12,7 +12,7 @@
 
 ### Outline
 
-…
+This session, which builds on last month’s introduction to computational linguistics (and looks forward to a presentation on language models at the end of the programme), discusses a range of approaches to digital text analysis including corpus linguistics, “distant reading” and text visualisation. After a theoretical introduction to the general theme, we look at case studies including different analytic tools and literary or digital research questions, and suggest a practical exercise involving the [Voyant Tools](https://voyant-tools.org/) platform for visualising patterns across an uploaded literary work.
 
 ### Required Readings
 
@@ -20,11 +20,17 @@
 
 ### Further Readings
 
-* …
+* Kaspar Beelen, Ruth Ahnert, Jon Lawrence, et al. 2026. “The Environmental Scan as a method for digital source criticism at scale.” In Ruth Ahnert, Emma Griffin & Jon Lawrence (Eds), Living with Machines: Computational Histories of the Age of Industry. University of London Press, pp. 33–89. https://doi.org/10.14296/xdyp6338
+* Andreas Fickers and Frédéric Clavert. ‘On Pyramids, Prisms, and Scalable Reading’. Journal of Digital History 1.1 (2021). https://journalofdigitalhistory.org/en/article/jXupS3QAeNgb
+* Justin Grimmer, Margaret E. Roberts, and Brandon M. Stewart. 2022. Text as Data: A New Framework for Machine Learning and the Social Sciences. Princeton University Press. https://press.princeton.edu/books/paperback/9780691207551/text-as-data [not OA]
+* Benjamin Krautter, The Scales of (Computational) Literary Studies: Martin Mueller’s Concept of Scalable Reading in Theory and Practice (December 2023). DOI: [10.1515/9783111317779-011](https://doi.org/10.1515/9783111317779-011)
+* Charles Pletcher & Matteo Romanello. 2026. “The makeup of Ajax: reconstructing networks of interpretation through the commentary tradition.” In V. Vitale & G. Bodard (Eds), Open Data in Ancient and Byzantine Studies, University of London Press, pp. 147–164. https://doi.org/10.63674/shcx2882
 
 ### Resources
 
-* …
+* [Clarin Language Resource Switchboard](https://switchboard.clarin.eu/)
+* [AntConc](https://www.laurenceanthony.net/software/antconc/)
+* [LancsBox](https://lancsbox.lancs.ac.uk/)
 
 ### Exercise
 
