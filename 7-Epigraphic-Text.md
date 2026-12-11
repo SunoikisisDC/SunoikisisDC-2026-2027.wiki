@@ -29,7 +29,9 @@ This session follows up on the discussions in previous weeks of EpiDoc and ontol
 
 ### Resources
 
-* …
+* Daniel A. Werning, [Text transcription in Egyptology](https://epidoc.stoa.org/gl/latest/app-epi-egyptology.html)
+* Eleanor Robson & Gabriel Bodard, [Text transcription following Oracc](https://epidoc.stoa.org/gl/latest/app-epi-oracc.html) (Cuneiform)
+* Federico Aurora et al., [Text transcription following Mycenaean usage (Wingspread Conventions)](https://epidoc.stoa.org/gl/latest/app-epi-mycenaean.html)
 
 ### Exercise
 
