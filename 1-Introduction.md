@@ -20,6 +20,8 @@ This session introduces the SunoikisisDC scheme in general and this semester's p
 
 ### Further Readings
 
+* Huskey, Samuel. 2019. “The Digital Latin Library: Cataloging and Publishing Critical Editions of Latin Texts.” In: Berti, M. ed. ''Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution.'' Berlin, Boston: De Gruyter Saur, pp. 19-34. https://doi.org/10.1515/9783110599572-003
+* Babeu, Alison. 2019. “The Perseus Catalog: of FRBR, Finding Aids, Linked Data, and Open Greek and Latin.” In: Berti, M. ed. ''Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution.'' Berlin, Boston: De Gruyter Saur, pp. 53-72. https://doi.org/10.1515/9783110599572-005
 * …
 
 ### Resources
