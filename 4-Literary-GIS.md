@@ -1,10 +1,10 @@
 ## Sunoikisis Digital Classics Spring 2027
 
-#### Session 4. …
+#### Session 4. Literary Geography
 
-**Led by**: …
+**Led by**: Darcy Krasne (Columbia University), Rebecca Seifried (University of Massachusetts Amherst)
 
-**Date**: Thursday 4th February 2027, 16:00–17:30 GMT
+**Date**: Wednesday 3rd February 2027, 16:00–17:30 GMT (DATE AND TIME TO BE CONFIRMED)
 
 **Youtube link**: tba
 
