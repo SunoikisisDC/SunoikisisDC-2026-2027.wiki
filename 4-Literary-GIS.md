@@ -12,7 +12,7 @@
 
 ### Outline
 
-…
+This session explores geographical technologies, including GIS, gazetteers and digital maps, to collect, visualise and analyse placenames and other spatial information in literary and historical texts.
 
 ### Required Readings
 
