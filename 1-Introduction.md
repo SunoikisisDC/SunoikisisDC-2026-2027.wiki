@@ -6,7 +6,7 @@
 
 **Date**: Thursday 14th January 2027, 16:00–17:30 GMT
 
-**Youtube link**: tba
+**Youtube link**: https://youtu.be/PrDH-oR4jZc
 
 **Slides**: tba
 
