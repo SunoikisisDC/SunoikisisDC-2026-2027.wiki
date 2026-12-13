@@ -12,7 +12,7 @@
 
 ### Outline
 
-…
+This session introduces methods and technologies for the annotation and analysis of translations of ancient texts and languages, including both manual and automated translation alignment. After a theoretical introduction to the field and practical case studies, we propose a hands-on exercise involving the [Ugarit iAligner](https://www.ugarit.ialigner.com/) and documentation of your own alignment principles.
 
 ### Required Readings
 
@@ -24,7 +24,8 @@
 
 ### Resources
 
-* …
+* [Ugarit iAligner](https://www.ugarit.ialigner.com/)
+* [Digital Rosetta Stone](https://www.digital-rosetta-stone.org/)
 
 ### Exercise
 
