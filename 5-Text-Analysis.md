@@ -28,6 +28,7 @@ This session, which builds on last month’s introduction to computational lingu
 
 ### Resources
 
+* Reshaped module: [Digital Approaches to Textual Analysis](https://reshaped.sas.ac.uk/course/view.php?id=94)
 * [Clarin Language Resource Switchboard](https://switchboard.clarin.eu/)
 * [AntConc](https://www.laurenceanthony.net/software/antconc/)
 * [LancsBox](https://lancsbox.lancs.ac.uk/)
