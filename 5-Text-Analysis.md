@@ -25,6 +25,14 @@ This session, which builds on last month’s introduction to computational lingu
 * Justin Grimmer, Margaret E. Roberts, and Brandon M. Stewart. 2022. Text as Data: A New Framework for Machine Learning and the Social Sciences. Princeton University Press. https://press.princeton.edu/books/paperback/9780691207551/text-as-data [not OA]
 * Benjamin Krautter, The Scales of (Computational) Literary Studies: Martin Mueller’s Concept of Scalable Reading in Theory and Practice (December 2023). DOI: [10.1515/9783111317779-011](https://doi.org/10.1515/9783111317779-011)
 * Charles Pletcher & Matteo Romanello. 2026. “The makeup of Ajax: reconstructing networks of interpretation through the commentary tradition.” In V. Vitale & G. Bodard (Eds), Open Data in Ancient and Byzantine Studies, University of London Press, pp. 147–164. https://doi.org/10.63674/shcx2882
+* Bushnell, Megan, and Kaspar Beelen, Digital Approaches to Textual Analysis, online course (2025). Available: https://reshaped.sas.ac.uk/course/view.php?id=94
+* Clement, Tanya, et al., ‘How Not to Read a Million Books’ (2009). Available: https://people.brandeis.edu/~unsworth/hownot2read.rutgers.html
+* Crane, Gregory, ‘What Do You Do with a Million Books?’, D-Lib Magazine, 12.3 (2006). Available: https://www.dlib.org/dlib/march06/crane/03crane.html
+* Davies, Mark, ‘AI/LLM Integration with the Corpora from English-Corpora.org’ (2025). Available: https://www.english-corpora.org/ai-llms/english-corpora-with-ai-llms.pdf
+* Davies, Mark, ‘Corpora and AI / LLMs’, YouTube (2025). Available: https://www.youtube.com/watch?v=WAzWoNzhZ9A
+* Underwood, Ted, ‘Seven Ways Humanists Are Using Computers to Understand Text’, 4 June 2015. Available: https://tedunderwood.com/2015/06/04/seven-ways-humanists-are-using-computers-to-understand-text/
+* Wynne, Martin, ed., Developing Linguistic Corpora: A Guide to Good Practice (Oxbow Books, 2005). Available: https://llds.ling-phil.ox.ac.uk/guides/dlc/citation.htm
+* Wynne, Martin, 'Searching and Concordancing', in Handbook of Corpus Linguistics, ed. by Merja Kytö & Anke Lüdeling (Mouton de Gruyter, 2008), pp. 706–737. Available: https://llds.ling-phil.ox.ac.uk/guides/searching/
 
 ### Resources
 
