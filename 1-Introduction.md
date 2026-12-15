@@ -49,6 +49,10 @@ This session introduces the SunoikisisDC scheme in general and this semester's p
 * [Regex 101 Tester](https://regex101.com/)
 * [Regexr Regex Tester](https://regexr.com/)
 
+#### Git
+* [W3Schools Git Introduction](https://www.w3schools.com/git/git_intro.asp)
+* [Git tutorials](https://git-scm.com/learn)
+* [About Github Desktop](https://docs.github.com/en/desktop/overview/about-github-desktop)
 
 ### Exercise
 
