@@ -25,6 +25,7 @@ This session introduces digital approaches to encoding the history, description 
 * Hugh Cayless, Charlotte Roueché, Tom Elliott & Gabriel Bodard. 2009. “Epigraphy in 2017,” Digital Humanities Quarterly 3.1. Available: https://digitalhumanities.org/dhq/vol/3/1/000030/000030.html
 * Anne Hunnell Chen, Carl R. Rice, Ilaria Bucci & J.A. Baird. 2026. “Digital epigraphy at Dura-Europos: toward a FAIR-er inscriptional corpus.” In V. Vitale & G. Bodard (eds.) Open Data in Ancient and Byzantine Studies. University of London Press. Pp. 185–206. Available: https://doi.org/10.63674/shcx2882
 * Petra Heřmánková, Vojtěch Kaše & Adéla Sobotková. 2021. “Inscriptions as data: digital epigraphy in macro-historical perspective.” Journal of Digital History 1. Available: https://journalofdigitalhistory.org/en/article/WBqfZzfi7nHK
+* Heřmánková, Petra, Imran Asif, Marietta Horster, and Jonathan R. W. Prag. 2025. “From Fragmented Data to Linked History: Developing the FAIR Epigraphic Vocabularies.” _Journal of Open Humanities Data_ 11(1). https://doi.org/10.5334/johd.428
 * Maniero Azzolini, A.C., Ortimini, P., Pellizzari di San Girolamo, C.C. (2025)“Wikibase and Wikidata for Greek and Latin Epigraphy: Modelling, Analysing, and Making Reusable Linked Open Data", SAEG Papers, vol. 1, 2025. Available: https://www.saeg-papers.it/ultimo-fascicolo#h.6zzzvpg7mcw2.
 * Irene Vagionakis. 2021. “Cretan Institutional Inscriptions: A New EpiDoc Database”, Journal of the Text Encoding Initiative, 21 September 2021. Available: https://doi.org/10.4000/jtei.3570
 
