@@ -4,7 +4,7 @@
 
 **Led by**: Darcy Krasne (Columbia University), Rebecca Seifried (University of Massachusetts Amherst)
 
-**Date**: Thuesday 4th February 2027, **17:00–18:30 GMT** (NB: later than usual time)
+**Date**: Thursday 4th February 2027, **17:00–18:30 GMT** (NB: later than usual time)
 
 **Youtube link**: https://youtu.be/Xs_AkW3tcyM
 
