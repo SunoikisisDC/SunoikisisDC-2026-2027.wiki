@@ -22,7 +22,7 @@ This session, the third of a cluster on textual analysis, introduces the computa
 
 * Ruth Ahnert. 2026. “Afterword: historians and the future of AI.” In Ruth Ahnert, Emma Griffin & Jon Lawrence (Eds), _Living with Machines: Computational Histories of the Age of Industry._ University of London Press, pp. 305–322. https://doi.org/10.14296/xdyp6338
 * Bamman, D. and Burns, P. J. 2020. “Latin BERT: A Contextual Language Model for Classical Philology.” *arXiv*:2009.10053. https://doi.org/10.48550/arXiv.2009.10053
-* Eleni Bozia. 2026. “Ethics and AI.” In E. Barker, O. Bobou, R. Raja (eds.), _The Oxford Handbook of Digital Classical Studies._ Pp. 149–160. https://doi.org/10.1093/9780197835210.003.0009 [not OA]
+* Eleni Bozia. 2026. “Ethics and AI.” In E. Barker, O. Bobou, R. Raja (eds.), _The Oxford Handbook of Digital Classical Studies._ Pp. 149–160.
 * Farina, Andrea, Barbara McGillivray, Martin Wynne and Thalassia Kontino. 2026. ‘Introducing COALA-1M Base Corpus for Latin Semantic Annotation’. *CLARIN Annual Conference Proceedings 2026*, 86–90. https://doi.org/10.5281/zenodo.22916661.
 * Farina, Andrea, Michele Ciletti, Barbara McGillivray, and Andrea Ballatore. 2026. ‘Sense-Based Annotation of Geographical Nouns in Ancient Greek and Latin: A Diachronic Study with LLMs’. *Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics.* https://doi.org/10.18653/v1/2026.latechclfl-1.26.
 * Farina, Andrea, Bastien Liétard, and Barbara McGillivray. 2027 (Forthcoming). ‘Between Dictionaries and WordNet: Semantic Granularity and Annotation Agreement in Latin’. *Proceedings of the 14th Global Wordnet Conference.*
