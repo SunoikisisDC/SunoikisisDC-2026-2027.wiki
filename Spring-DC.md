@@ -3,12 +3,12 @@
 
 Organised by Gabriel Bodard (University of London) and Hallie Meredith (Washington State University)
 
-Most meetings on Thursdays at 16:00–17:30 GMT = 08:00–09:30 PST
+Most meetings on Thursdays at 16:00–17:30 GMT = 08:00–09:30 PST (NB 4th Feb one hour later)
 
 1. Thu, 14 Jan 2027. [Introduction: Finding and Cleaning Texts](1-Introduction) (Monica Berti, Gabriel Bodard, Hallie Meredith, Katharine Shields)
 1. Thu, 21 Jan 2027. [Computational Linguistics and Ancient Languages](2-Computational-Linguistics) (Katharine Shields, Polina Yordanova)
 1. Thu, 28 Jan 2027. [Epigraphic Editions, Metadata and Ontology](3-Epigraphic-Editions) (Gabriel Bodard, Emily Helm, Anna Clara Maniero Azzolini)
-1. **Wed, 3 Feb 2027**. [Literary Geography](4-Literary-GIS) (Darcy Krasne, Rebecca Seifried)
+1. Thu 4 Feb 2027, **17:00 GMT**. [Literary Geography](4-Literary-GIS) (Darcy Krasne, Rebecca Seifried)
 1. Thu, 11 Feb 2027. [Text Analysis and Visualisation](5-Text-Analysis) (Kaspar Beelen, Megan Bushnell, Christopher Ohge)
 1. Thu, 25 Feb 2027. [Papyrology and Digital Methods](6-Papyrology) (Despina Borcea, Marja Vierros)
 1. Thu, 4 Mar 2027. [Epigraphic Editions, Text and Internationalisation](7-Epigraphic-Text) (Gabriel Bodard, Nicolas Souchon)
